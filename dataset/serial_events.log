@@ -318,3 +318,9 @@
 2026-12-10T13:34:53  session 20261210_133453 subject S08 fw glove-fw-2
 2026-12-10T14:03:37  z: HEALTH_FAIL:thumb(0.83g)
 2026-12-10T14:03:50  z: HEALTH_FAIL:ring(0.77g) middle(0.79g)
+2026-12-10T14:08:40  session 20261210_140840 subject S02 fw glove-fw-2
+2026-12-10T14:10:45  cal step 2 REJECTED (1): ring: gyroLsb=23.7 (want 16.4, the +/-2000 dps range) | STEP2_OK:yawDeg=-168.3,-42.1,-30.0,-173.0,12.9;gyroLsb=16.4,23.7,16.4,16.4,16.4,16.4
+2026-12-10T14:10:55  cal step 2 REJECTED (2): index: gyroLsb=10.3 (want 16.4, the +/-2000 dps range) | STEP2_OK:yawDeg=-164.6,-43.2,-30.0,-177.6,-3.5;gyroLsb=16.4,16.4,16.4,10.3,16.4,16.4
+2026-12-10T14:11:06  cal step 2 REJECTED (3): index: gyroLsb=12 (want 16.4, the +/-2000 dps range) | STEP2_OK:yawDeg=-163.0,-42.0,-23.5,-169.2,13.5;gyroLsb=16.4,16.4,16.4,12.0,16.4,16.4
+2026-12-10T14:11:18  cal step 2 REJECTED (1): ring: gyroLsb=47.9 (want 16.4, the +/-2000 dps range); middle: gyroLsb=32.8 (want 16.4, the +/-2000 dps range); index: gyroLsb=32.8 (want 16.4, the +/-2000 dps range) | STEP2_OK:yawDeg=-169.7,-43.6,-31.1,-173.6,14.9;gyroLsb=16.4,47.9,32.8,32.8,16.4,16.4
+2026-12-10T14:11:48  session 20261210_141148 subject S01 fw glove-fw-2
