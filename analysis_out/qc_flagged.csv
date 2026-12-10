@@ -40,6 +40,8 @@ dataset/bakulla/Pujan/S07_sample_007.csv,finger_jump>35%/frame
 dataset/bakulla/Pujan/S07_sample_008.csv,finger_jump>35%/frame
 dataset/bakulla/Pujan/S07_sample_009.csv,finger_jump>35%/frame
 dataset/bakulla/Pujan/S07_sample_010.csv,finger_jump>35%/frame
+dataset/bakulla/Swastika/S08_sample_001.csv,roll_wrap
+dataset/bakulla/Swastika/S08_sample_006.csv,roll_wrap
 dataset/baliyo/Nigah/S05_sample_001.csv,finger_jump>35%/frame
 dataset/baliyo/Nigah/S05_sample_002.csv,finger_jump>35%/frame
 dataset/baliyo/Nigah/S05_sample_003.csv,finger_jump>35%/frame
@@ -107,6 +109,7 @@ dataset/cha/Pujan/S07_sample_008.csv,finger_jump>35%/frame
 dataset/cha/Pujan/S07_sample_009.csv,finger_jump>35%/frame
 dataset/cha/Pujan/S07_sample_010.csv,finger_jump>35%/frame
 dataset/cha/Pujan/S07_sample_011.csv,finger_jump>35%/frame
+dataset/hariyo/Swastika/S08_sample_007.csv,finger_jump>35%/frame
 dataset/idle/Nigah/S05_sample_002.csv,finger_jump>35%/frame
 dataset/ja/Nigah/S05_sample_001.csv,finger_jump>35%/frame
 dataset/ja/Nigah/S05_sample_002.csv,finger_jump>35%/frame
@@ -247,6 +250,16 @@ dataset/khusi/Pujan/S07_sample_007.csv,finger_jump>35%/frame
 dataset/khusi/Pujan/S07_sample_008.csv,finger_jump>35%/frame
 dataset/khusi/Pujan/S07_sample_009.csv,finger_jump>35%/frame
 dataset/khusi/Pujan/S07_sample_010.csv,finger_jump>35%/frame
+dataset/khusi/Swastika/S08_sample_001.csv,finger_jump>35%/frame
+dataset/khusi/Swastika/S08_sample_002.csv,finger_jump>35%/frame
+dataset/khusi/Swastika/S08_sample_003.csv,finger_jump>35%/frame
+dataset/khusi/Swastika/S08_sample_004.csv,finger_jump>35%/frame
+dataset/khusi/Swastika/S08_sample_005.csv,finger_jump>35%/frame
+dataset/khusi/Swastika/S08_sample_006.csv,finger_jump>35%/frame
+dataset/khusi/Swastika/S08_sample_007.csv,finger_jump>35%/frame
+dataset/khusi/Swastika/S08_sample_008.csv,finger_jump>35%/frame
+dataset/khusi/Swastika/S08_sample_009.csv,finger_jump>35%/frame
+dataset/khusi/Swastika/S08_sample_010.csv,finger_jump>35%/frame
 dataset/ma/Nigah/S05_sample_001.csv,finger_jump>35%/frame
 dataset/ma/Nigah/S05_sample_005.csv,finger_jump>35%/frame
 dataset/ma/Nigah/S05_sample_007.csv,finger_jump>35%/frame
