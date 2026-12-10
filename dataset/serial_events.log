@@ -311,3 +311,10 @@
 2026-12-10T13:10:34  session 20261210_131034 subject S08 fw glove-fw-2
 2026-12-10T13:13:34  z: HEALTH_FAIL:thumb(1.20g)
 2026-12-10T13:22:10  non-CSV line while recording: 'WARN:FS_FIXED,wrist'
+2026-12-10T13:32:57  hardware fault: re-zero health check failed 3 times
+2026-12-10T13:33:25  cal step 1 timed out (1/2)
+2026-12-10T13:33:58  link error: error: (5, 'Input/output error')
+2026-12-10T13:34:00  connected /dev/ttyUSB1
+2026-12-10T13:34:53  session 20261210_133453 subject S08 fw glove-fw-2
+2026-12-10T14:03:37  z: HEALTH_FAIL:thumb(0.83g)
+2026-12-10T14:03:50  z: HEALTH_FAIL:ring(0.77g) middle(0.79g)
