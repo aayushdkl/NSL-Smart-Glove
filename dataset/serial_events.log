@@ -324,3 +324,61 @@
 2026-12-10T14:11:06  cal step 2 REJECTED (3): index: gyroLsb=12 (want 16.4, the +/-2000 dps range) | STEP2_OK:yawDeg=-163.0,-42.0,-23.5,-169.2,13.5;gyroLsb=16.4,16.4,16.4,12.0,16.4,16.4
 2026-12-10T14:11:18  cal step 2 REJECTED (1): ring: gyroLsb=47.9 (want 16.4, the +/-2000 dps range); middle: gyroLsb=32.8 (want 16.4, the +/-2000 dps range); index: gyroLsb=32.8 (want 16.4, the +/-2000 dps range) | STEP2_OK:yawDeg=-169.7,-43.6,-31.1,-173.6,14.9;gyroLsb=16.4,47.9,32.8,32.8,16.4,16.4
 2026-12-10T14:11:48  session 20261210_141148 subject S01 fw glove-fw-2
+2026-12-13T14:16:59  connected /dev/ttyUSB0
+2026-12-13T14:18:01  S: HEALTH_FAIL:ring(0.75g)
+2026-12-13T14:18:04  session 20261213_141804 subject S09 fw glove-fw-2
+2026-12-13T14:18:13  diagnostics requested
+2026-12-13T14:19:15  z: HEALTH_FAIL:calibration steps 1, 2 and 4 must pass first
+2026-12-13T14:19:16  z: HEALTH_FAIL:calibration steps 1, 2 and 4 must pass first
+2026-12-13T14:19:16  hardware fault: re-zero health check failed 3 times
+2026-12-13T14:19:35  cal step 2 REJECTED (1): ring: gyroLsb=22.8 (want 16.4, the +/-2000 dps range); middle: gyroLsb=20.6 (want 16.4, the +/-2000 dps range) | STEP2_OK:yawDeg=50.4,134.7,133.2,108.2,-12.4;gyroLsb=16.4,22.8,20.6,16.4,16.4,16.4
+2026-12-13T14:19:45  cal step 2 REJECTED (2): ring: gyroLsb=32.8 (want 16.4, the +/-2000 dps range) | STEP2_OK:yawDeg=41.5,133.6,134.2,106.0,-22.6;gyroLsb=16.4,32.8,16.4,16.4,16.4,16.4
+2026-12-13T14:20:10  cal step 2 REJECTED (3): ring: gyroLsb=10.2 (want 16.4, the +/-2000 dps range); index: gyroLsb=32.8 (want 16.4, the +/-2000 dps range) | STEP2_OK:yawDeg=47.1,138.0,136.3,110.5,-19.1;gyroLsb=16.4,10.2,16.4,32.8,16.4,16.4
+2026-12-13T14:20:21  cal step 2 REJECTED (1): ring: gyroLsb=21.1 (want 16.4, the +/-2000 dps range); middle: gyroLsb=22.9 (want 16.4, the +/-2000 dps range); thumb: gyroLsb=23.2 (want 16.4, the +/-2000 dps range) | STEP2_OK:yawDeg=45.8,133.4,132.5,109.3,-20.3;gyroLsb=16.4,21.1,22.9,16.4,23.2,16.4
+2026-12-13T14:20:32  cal step 2 REJECTED (2): wrist: gyroLsb=12.1 (want 16.4, the +/-2000 dps range) | STEP2_OK:yawDeg=49.3,139.6,137.4,110.3,-27.9;gyroLsb=16.4,16.4,16.4,16.4,16.4,12.1
+2026-12-13T14:20:43  cal step 2 REJECTED (3): pinky: gyroLsb=32.8 (want 16.4, the +/-2000 dps range); ring: gyroLsb=23.5 (want 16.4, the +/-2000 dps range); index: gyroLsb=10 (want 16.4, the +/-2000 dps range) | STEP2_OK:yawDeg=46.7,135.5,133.2,109.1,-22.3;gyroLsb=32.8,23.5,16.4,10.0,16.4,16.4
+2026-12-13T14:20:57  cal step 2 REJECTED (1): ring: gyroLsb=32.8 (want 16.4, the +/-2000 dps range); middle: gyroLsb=65.5 (want 16.4, the +/-2000 dps range); index: gyroLsb=24.4 (want 16.4, the +/-2000 dps range); thumb: gyroLsb=10 (want 16.4, the +/-2000 dps range); wrist: gyroLsb=12.2 (want 16.4, the +/-2000 dps range) | STEP2_OK:yawDeg=46.8,136.4,135.2,108.2,-22.8;gyroLsb=16.4,32.8,65.5,24.4,10.0,12.2
+2026-12-13T14:21:07  cal step 2 REJECTED (2): pinky: gyroLsb=32.8 (want 16.4, the +/-2000 dps range); middle: gyroLsb=32.8 (want 16.4, the +/-2000 dps range); index: gyroLsb=32.8 (want 16.4, the +/-2000 dps range); thumb: gyroLsb=32.8 (want 16.4, the +/-2000 dps range) | STEP2_OK:yawDeg=48.5,137.3,136.0,108.6,-23.6;gyroLsb=32.8,16.4,32.8,32.8,32.8,16.4
+2026-12-13T14:21:17  cal step 2 REJECTED (3): middle: gyroLsb=22.3 (want 16.4, the +/-2000 dps range); index: gyroLsb=22.1 (want 16.4, the +/-2000 dps range); thumb: gyroLsb=32.8 (want 16.4, the +/-2000 dps range) | STEP2_OK:yawDeg=50.5,140.6,137.6,109.4,-25.4;gyroLsb=16.4,16.4,22.3,22.1,32.8,16.4
+2026-12-13T14:21:36  cal step 2 REJECTED (1): pinky: gyroLsb=32.8 (want 16.4, the +/-2000 dps range); middle: gyroLsb=22.3 (want 16.4, the +/-2000 dps range); index: gyroLsb=22.1 (want 16.4, the +/-2000 dps range); thumb: gyroLsb=32.8 (want 16.4, the +/-2000 dps range) | STEP2_OK:yawDeg=42.3,133.7,132.3,105.8,-25.5;gyroLsb=32.8,16.4,22.3,22.1,32.8,16.4
+2026-12-13T14:21:48  cal step 2 REJECTED (2): ring: gyroLsb=24.4 (want 16.4, the +/-2000 dps range); middle: gyroLsb=22.3 (want 16.4, the +/-2000 dps range); index: gyroLsb=22.1 (want 16.4, the +/-2000 dps range); thumb: gyroLsb=42.2 (want 16.4, the +/-2000 dps range) | STEP2_OK:yawDeg=55.6,148.5,141.0,115.4,-28.9;gyroLsb=16.4,24.4,22.3,22.1,42.2,16.4
+2026-12-13T14:22:02  cal step 2 REJECTED (3): ring: gyroLsb=24.4 (want 16.4, the +/-2000 dps range); middle: gyroLsb=22.3 (want 16.4, the +/-2000 dps range); index: gyroLsb=22.1 (want 16.4, the +/-2000 dps range); thumb: gyroLsb=42.2 (want 16.4, the +/-2000 dps range) | STEP2_OK:yawDeg=34.1,120.9,119.1,94.3,-38.2;gyroLsb=16.4,24.4,22.3,22.1,42.2,16.4
+2026-12-13T14:22:11  cal step 2 REJECTED (1): ring: gyroLsb=24.4 (want 16.4, the +/-2000 dps range); middle: gyroLsb=22.3 (want 16.4, the +/-2000 dps range); index: gyroLsb=22.1 (want 16.4, the +/-2000 dps range); thumb: gyroLsb=42.2 (want 16.4, the +/-2000 dps range) | STEP2_OK:yawDeg=48.8,141.8,139.3,114.0,-31.1;gyroLsb=16.4,24.4,22.3,22.1,42.2,16.4
+2026-12-13T14:22:23  cal step 2 REJECTED (2): ring: gyroLsb=24.4 (want 16.4, the +/-2000 dps range); middle: gyroLsb=22.3 (want 16.4, the +/-2000 dps range); index: gyroLsb=22.1 (want 16.4, the +/-2000 dps range); thumb: gyroLsb=42.2 (want 16.4, the +/-2000 dps range) | STEP2_OK:yawDeg=47.6,142.8,137.9,117.3,-27.4;gyroLsb=16.4,24.4,22.3,22.1,42.2,16.4
+2026-12-13T14:22:33  link error: error: (5, 'Input/output error')
+2026-12-13T14:22:35  connected /dev/ttyUSB1
+2026-12-13T14:23:19  cal step 2 REJECTED (1): pinky: gyroLsb=32.8 (want 16.4, the +/-2000 dps range); ring: gyroLsb=32.8 (want 16.4, the +/-2000 dps range); middle: gyroLsb=24 (want 16.4, the +/-2000 dps range) | STEP2_OK:yawDeg=5.1,-61.0,-9.3,170.0,43.1;gyroLsb=32.8,32.8,24.0,16.4,16.4,16.4
+2026-12-13T14:23:29  cal step 2 REJECTED (2): index: gyroLsb=11.7 (want 16.4, the +/-2000 dps range); thumb: gyroLsb=65.5 (want 16.4, the +/-2000 dps range) | STEP2_OK:yawDeg=8.9,-62.8,-13.2,165.2,35.5;gyroLsb=16.4,16.4,16.4,11.7,65.5,16.4
+2026-12-13T14:23:46  cal step 2 REJECTED (3): index: gyroLsb=11.8 (want 16.4, the +/-2000 dps range) | STEP2_OK:yawDeg=15.7,-53.5,-9.8,160.2,20.9;gyroLsb=16.4,16.4,16.4,11.8,16.4,16.4
+2026-12-13T14:23:58  cal step 2 REJECTED (1): middle: gyroLsb=32.8 (want 16.4, the +/-2000 dps range); index: gyroLsb=11.8 (want 16.4, the +/-2000 dps range); wrist: gyroLsb=32.8 (want 16.4, the +/-2000 dps range) | STEP2_OK:yawDeg=17.0,-51.8,-8.2,162.8,25.6;gyroLsb=16.4,16.4,32.8,11.8,16.4,32.8
+2026-12-13T14:24:10  cal step 2 REJECTED (2): pinky: gyroLsb=32.8 (want 16.4, the +/-2000 dps range); middle: gyroLsb=32.8 (want 16.4, the +/-2000 dps range); index: gyroLsb=11.8 (want 16.4, the +/-2000 dps range); thumb: gyroLsb=10 (want 16.4, the +/-2000 dps range); wrist: gyroLsb=32.8 (want 16.4, the +/-2000 dps range) | STEP2_OK:yawDeg=20.0,-48.1,-3.8,167.4,37.0;gyroLsb=32.8,16.4,32.8,11.8,10.0,32.8
+2026-12-13T14:24:24  cal step 2 REJECTED (3): index: gyroLsb=11.8 (want 16.4, the +/-2000 dps range); thumb: gyroLsb=32.8 (want 16.4, the +/-2000 dps range); wrist: gyroLsb=21.1 (want 16.4, the +/-2000 dps range) | STEP2_OK:yawDeg=22.4,-46.9,-1.6,170.9,40.8;gyroLsb=16.4,16.4,16.4,11.8,32.8,21.1
+2026-12-13T14:24:43  link error: error: (5, 'Input/output error')
+2026-12-13T14:24:48  connected /dev/ttyUSB0
+2026-12-13T14:25:40  cal step 2 REJECTED (1): pinky: gyroLsb=24.5 (want 16.4, the +/-2000 dps range); ring: gyroLsb=21.5 (want 16.4, the +/-2000 dps range); index: gyroLsb=21.4 (want 16.4, the +/-2000 dps range) | STEP2_OK:yawDeg=67.1,-135.6,134.5,121.2,-10.9;gyroLsb=24.5,21.5,16.4,21.4,16.4,16.4
+2026-12-13T14:25:51  cal step 2 REJECTED (2): pinky: gyroLsb=10 (want 16.4, the +/-2000 dps range); index: gyroLsb=21.4 (want 16.4, the +/-2000 dps range); wrist: gyroLsb=22.4 (want 16.4, the +/-2000 dps range) | STEP2_OK:yawDeg=65.3,-135.1,134.6,117.9,-14.7;gyroLsb=10.0,16.4,16.4,21.4,16.4,22.4
+2026-12-13T14:26:18  cal step 2 REJECTED (3): pinky: gyroLsb=10 (want 16.4, the +/-2000 dps range); index: gyroLsb=43.4 (want 16.4, the +/-2000 dps range) | STEP2_OK:yawDeg=64.8,-136.9,129.8,111.8,-18.0;gyroLsb=10.0,16.4,16.4,43.4,16.4,16.4
+2026-12-13T14:26:33  cal step 2 REJECTED (1): pinky: gyroLsb=65.5 (want 16.4, the +/-2000 dps range); ring: gyroLsb=22.1 (want 16.4, the +/-2000 dps range); middle: gyroLsb=32.8 (want 16.4, the +/-2000 dps range); index: gyroLsb=65.5 (want 16.4, the +/-2000 dps range); thumb: gyroLsb=32.8 (want 16.4, the +/-2000 dps range) | STEP2_OK:yawDeg=51.5,-143.3,129.0,121.8,4.3;gyroLsb=65.5,22.1,32.8,65.5,32.8,16.4
+2026-12-13T14:27:11  connected /dev/ttyUSB0
+2026-12-13T14:27:46  connected /dev/ttyUSB0
+2026-12-13T14:28:33  cal step 4 REJECTED (1): thumb: fist range 52 deg (want >= 60); curl tighter | STEP4_OK:closeAngles=169.8,197.3,188.8,202.1,51.9
+2026-12-13T14:28:44  session 20261213_142844 subject S09 fw glove-fw-2
+2026-12-13T14:30:57  z: HEALTH_FAIL:pinky(1.29g) index(0.56g) thumb(0.60g) wrist(0.53g)
+2026-12-13T14:38:15  z: HEALTH_FAIL:middle(1.19g)
+2026-12-13T14:49:00  z: HEALTH_FAIL:pinky(1.74g)
+2026-12-13T15:04:13  non-CSV line while recording: 'WARN:FS_FIXED,wrist'
+2026-12-13T15:11:03  non-CSV line while recording: 'WARN:I2C_FAIL,middle,25'
+2026-12-13T15:11:09  diagnostics requested
+2026-12-13T15:11:22  non-CSV line while recording: 'WARN:I2C_FAIL,middle,24'
+2026-12-13T15:15:26  cal step 2 REJECTED (1): pinky: gyroLsb=23.9 (want 16.4, the +/-2000 dps range); middle: gyroLsb=10 (want 16.4, the +/-2000 dps range); index: gyroLsb=32.8 (want 16.4, the +/-2000 dps range); wrist: gyroLsb=12.1 (want 16.4, the +/-2000 dps range) | STEP2_OK:yawDeg=75.0,140.8,122.1,114.9,-25.3;gyroLsb=23.9,16.4,10.0,32.8,16.4,12.1
+2026-12-13T15:16:04  session 20261213_151604 subject S10 fw glove-fw-2
+2026-12-13T15:18:32  z: HEALTH_FAIL:pinky(0.75g) ring(0.60g) middle(0.75g) thumb(1.48g)
+2026-12-13T15:20:44  z: HEALTH_FAIL:pinky(0.61g) ring(0.69g) index(1.69g) thumb(0.58g)
+2026-12-13T15:25:38  z: HEALTH_FAIL:pinky(0.85g)
+2026-12-13T15:39:06  z: HEALTH_FAIL:pinky(0.84g) ring(0.71g) middle(0.67g)
+2026-12-13T15:40:06  z: HEALTH_FAIL:index(1.45g)
+2026-12-13T16:00:49  cal step 2 REJECTED (1): middle: gyroLsb=32.8 (want 16.4, the +/-2000 dps range); index: gyroLsb=32.8 (want 16.4, the +/-2000 dps range) | STEP2_OK:yawDeg=64.6,166.8,149.5,98.0,-35.8;gyroLsb=16.4,16.4,32.8,32.8,16.4,16.4
+2026-12-13T16:01:27  session 20261213_160127 subject S11 fw glove-fw-2
+2026-12-13T16:03:13  diagnostics requested
+2026-12-13T16:05:25  z: HEALTH_FAIL:pinky(1.98g) index(1.97g)
+2026-12-13T16:19:00  non-CSV line while recording: 'WARN:FS_FIXED,wrist'
