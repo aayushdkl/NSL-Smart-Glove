@@ -1,16 +1,16 @@
 true,pred,n,pct_of_true,main_people
-ka,ma,10,0.07462686567164178,"Sudarshan(5), Swastika(3), Dipesh(1)"
-ma,ka,9,0.075,"Biraj(6), Alin(2), Swastika(1)"
-baliyo,aap,8,0.06504065040650407,Pratik(8)
-aap,sombar,8,0.061068702290076333,Alin(8)
-bakulla,sombar,7,0.056,Alin(7)
-ja,idle,4,0.03333333333333333,Alin(4)
-idle,ma,4,0.03305785123966942,"Biraj(1), Pratik(1), Swastika(1)"
-cha,idle,3,0.024793388429752067,"Pratik(2), Nigah(1)"
-javelinthrow,buwa,3,0.025,Sudarshan(3)
-khusi,ma,3,0.025,Swastika(3)
-ma,khanchhu,3,0.025,Biraj(3)
-khanchhu,cha,2,0.015384615384615385,"Yogesh(1), aayush(1)"
-khanchhu,ball,2,0.015384615384615385,"Niroj(1), Sudarshan(1)"
-bakulla,janchhu,2,0.016,Alin(2)
-bakulla,javelinthrow,2,0.016,Dipesh(2)
+ma,ka,12,0.09230769230769231,"Biraj(6), Alin(3), Nishant(2)"
+ka,ma,10,0.06944444444444445,"Sudarshan(5), Dipesh(2), Swastika(2)"
+baliyo,aap,8,0.06015037593984962,Pratik(8)
+bakulla,sombar,7,0.05185185185185185,Alin(7)
+aap,sombar,6,0.0425531914893617,Alin(6)
+bakulla,pahad,4,0.02962962962962963,"Alin(3), Biraj(1)"
+ja,idle,4,0.03076923076923077,Alin(4)
+pahad,janchhu,4,0.03076923076923077,"Yogesh(3), Biraj(1)"
+ma,khanchhu,3,0.023076923076923078,Biraj(3)
+idle,ma,3,0.022900763358778626,"Swastika(2), Pratik(1)"
+cha,idle,3,0.022900763358778626,"Pratik(2), Nigah(1)"
+javelinthrow,buwa,3,0.023076923076923078,Sudarshan(3)
+bakulla,javelinthrow,2,0.014814814814814815,Dipesh(2)
+khusi,ma,2,0.015384615384615385,Swastika(2)
+bakulla,ka,2,0.014814814814814815,Biraj(2)
