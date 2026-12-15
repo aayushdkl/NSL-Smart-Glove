@@ -1,16 +1,16 @@
 true,pred,n,pct_of_true,main_people
-ma,ka,12,0.09230769230769231,"Biraj(6), Alin(3), Nishant(2)"
-ka,ma,10,0.06944444444444445,"Sudarshan(5), Dipesh(2), Swastika(2)"
-baliyo,aap,8,0.06015037593984962,Pratik(8)
-bakulla,sombar,7,0.05185185185185185,Alin(7)
-aap,sombar,6,0.0425531914893617,Alin(6)
-bakulla,pahad,4,0.02962962962962963,"Alin(3), Biraj(1)"
-ja,idle,4,0.03076923076923077,Alin(4)
-pahad,janchhu,4,0.03076923076923077,"Yogesh(3), Biraj(1)"
-ma,khanchhu,3,0.023076923076923078,Biraj(3)
-idle,ma,3,0.022900763358778626,"Swastika(2), Pratik(1)"
-cha,idle,3,0.022900763358778626,"Pratik(2), Nigah(1)"
-javelinthrow,buwa,3,0.023076923076923078,Sudarshan(3)
-bakulla,javelinthrow,2,0.014814814814814815,Dipesh(2)
-khusi,ma,2,0.015384615384615385,Swastika(2)
-bakulla,ka,2,0.014814814814814815,Biraj(2)
+aap,sombar,17,0.10559006211180125,"Riman(10), Krishna(7)"
+ka,ma,17,0.10365853658536585,"Krishna(10), Sudarshan(3), Swastika(2)"
+ma,ka,15,0.1,"Biraj(6), Nishant(5), Nigah(2)"
+ma,khanchhu,10,0.06666666666666667,"Riman(8), Biraj(2)"
+baliyo,sombar,9,0.058823529411764705,"Krishna(8), Swastika(1)"
+buwa,khanchhu,9,0.06,Riman(9)
+baliyo,aap,7,0.0457516339869281,Pratik(7)
+bakulla,sombar,6,0.03870967741935484,Alin(6)
+buwa,sombar,5,0.03333333333333333,Krishna(5)
+baliyo,buwa,4,0.026143790849673203,Riman(4)
+pahad,buwa,4,0.02666666666666667,Nigah(4)
+pahad,idle,4,0.02666666666666667,Biraj(4)
+ja,idle,4,0.02666666666666667,Alin(4)
+ka,khanchhu,4,0.024390243902439025,Alin(4)
+aap,pahad,3,0.018633540372670808,Krishna(3)
